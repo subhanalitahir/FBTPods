@@ -879,6 +879,8 @@ class App:
                 if getattr(tr, "axes_fixed", False):
                     tr.axes_fixed = False
                     from .tracker import ROLE_ZH
+import utils.transport
+import utils.session
                     self._say(f"{ROLE_ZH.get(tr.role, tr.role)}的耳機：陀螺儀軸向和加速度計不同，已自動修正。"
                               "請重做一次設定精靈的校正（站直 → 滑雪姿勢 → 完整重置）")
                     self._save_calibration()

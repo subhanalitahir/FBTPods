@@ -15,3 +15,5 @@ models/*.onnx
 training/data/
 # written while packaging (version + commit)
 /build_info.json
+config.bat
+node_modules
